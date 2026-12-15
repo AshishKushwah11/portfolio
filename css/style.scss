@@ -4594,10 +4594,17 @@ $border-color1: #0b486c;
     }
 }
 
+.akj{
+    width: 100%;
+    height: 100px;
+    background-color: red;
+}
+
+
 @media screen and (max-width:767px) {
 
     .header {
-        // display: none;cl
+        display: none;
     }
 
     .banner {
