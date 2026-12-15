@@ -3394,5 +3394,121 @@ html {
     font-size: 12px;
   }
 }
+@media screen and (max-width: 992px) {
+  .header {
+    display: none;
+  }
+  .banner-box {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  .banner-box .banner-one {
+    width: 100% !important;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+  .banner-box .banner-one .creat-ui {
+    font-size: 48px !important;
+    padding-right: 0px !important;
+  }
+  .banner-box .banner-one .banner-box {
+    margin-top: 20px;
+    flex-direction: row;
+    justify-content: center;
+  }
+  .banner-box .banner-one .banner-git {
+    justify-content: center;
+  }
+  .banner-box .banner-two {
+    width: 70% !important;
+  }
+  #about .web-heading p {
+    font-size: 12px;
+  }
+  #about .web-heading h2 {
+    font-size: 33px;
+  }
+  #about .about_ziro {
+    width: 100%;
+    flex-direction: column;
+  }
+  #about .about_ziro .about_one {
+    width: 100%;
+  }
+  #about .about_ziro .about_two {
+    width: 100%;
+  }
+  #skills .skills2 .web-heading p {
+    font-size: 12px;
+  }
+  #skills .skills2 .web-heading h2 {
+    font-size: 33px;
+  }
+  #skills .skills2 .skill-box {
+    width: 100%;
+  }
+  #skills .skills2 .skill-box .skill4 {
+    width: 48%;
+  }
+  #skills .skills2 .skill-box .skill4 .skill8 {
+    flex-wrap: wrap;
+  }
+  #services {
+    width: 100%;
+  }
+  #services .services-box {
+    width: 100%;
+  }
+  #services .services-box .web-heading p {
+    font-size: 12px;
+  }
+  #services .services-box .web-heading h2 {
+    font-size: 33px;
+  }
+  #services .services-box .services1 {
+    width: 100%;
+  }
+  #services .services-box .services1 .services2 {
+    width: 48%;
+  }
+  .my-work .my-work1 {
+    width: 100%;
+  }
+  .my-work .my-work1 .web-heading p {
+    font-size: 12px;
+  }
+  .my-work .my-work1 .web-heading h2 {
+    font-size: 33px;
+  }
+  .my-work .my-work1 .work-box {
+    width: 100%;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+  .my-work .my-work1 .work-box .work-box1 {
+    width: 48%;
+  }
+  #Portfolio {
+    width: 100%;
+  }
+  #Portfolio .web-heading p {
+    font-size: 12px;
+  }
+  #Portfolio .web-heading h2 {
+    font-size: 33px;
+  }
+  #Portfolio .tap-project .tab-button {
+    flex-wrap: wrap;
+  }
+  #Portfolio .tap-project .all_project {
+    width: 100%;
+  }
+  #Portfolio .tap-project .all_project .view-side-one {
+    width: 48%;
+  }
+}
 
 /*# sourceMappingURL=compile.css.map */

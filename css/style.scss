@@ -4871,9 +4871,10 @@ $border-color1: #0b486c;
                             padding: 11px 15px;
                         }
                     }
-                    .use-tech{
 
-                        .use-tech-one{
+                    .use-tech {
+
+                        .use-tech-one {
                             padding: 3px 4px;
                         }
                     }
@@ -4943,7 +4944,7 @@ $border-color1: #0b486c;
                     gap: 10px;
 
                     .experience-for {
-                        width:71% !important;
+                        width: 71% !important;
                         text-align: center;
                     }
                 }
@@ -4951,16 +4952,17 @@ $border-color1: #0b486c;
             }
 
             .Journey {
-                
+
                 width: 100%;
+
                 .Journey-one {
                     flex-direction: column !important;
                     gap: 10px;
 
-                    .Journey-two{
+                    .Journey-two {
                         width: 60% !important;
                         text-align: center;
-                        
+
                     }
                 }
             }
@@ -4992,119 +4994,327 @@ $border-color1: #0b486c;
         }
     }
 
-    #contact{
+    #contact {
 
-         .web-heading{
+        .web-heading {
 
-            p{
+            p {
                 font-size: 12px;
             }
-            h2{
+
+            h2 {
                 font-size: 33px;
             }
 
         }
 
-        .contact-ziro{
+        .contact-ziro {
             margin-top: 50px;
             flex-direction: column;
             // gap: 20px;
 
-            .contact-one{
+            .contact-one {
                 width: 100% !important;
 
-                .mail{
-padding: 15px;
+                .mail {
+                    padding: 15px;
                     gap: 15px;
-                    .mail-one{
+
+                    .mail-one {
                         // width: 100px !important;
-                    } 
-                    .phone{
+                    }
+
+                    .phone {
                         width: 60px;
                         // height: 45px;
                     }
                 }
             }
-            .contact-two{
+
+            .contact-two {
                 width: 100% !important;
                 padding: 0;
                 margin-top: 40px;
 
-                .form{
+                .form {
                     width: 100%;
                     flex-direction: column;
 
-                    .name-row{
-                        
+                    .name-row {
+
                         flex-direction: column;
 
-                        .name{
+                        .name {
                             width: 100% !important;
-                        } 
+                        }
                     }
-                    .phone-row{
+
+                    .phone-row {
                         flex-direction: column;
 
-                        .phone-num{
+                        .phone-num {
                             width: 100%;
                         }
                     }
-                    .what{
+
+                    .what {
                         flex-direction: column;
 
-                        .what-btn{
+                        .what-btn {
                             width: 100%;
                         }
-                        .what-btn-two{
+
+                        .what-btn-two {
                             width: 100%;
                         }
                     }
                 }
             }
 
-            
+
         }
     }
 
-    .footer{
+    .footer {
+        width: 100%;
+
+
+        .footer-box {
+            flex-direction: column;
+
+            .footer-one {
                 width: 100%;
-               
 
-                .footer-box{
-                    flex-direction: column;
-
-                    .footer-one{
-                        width: 100%;
-
-                        h4{
-                            margin-top: 35px;
-                            margin-bottom: 15px;
-                        }
-                    }
-                     .footer-two{
-                        width: 100%;
-
-                        h4{
-                            margin-top: 35px;
-                            margin-bottom: 15px;
-                        }
-                     }
-                }
-
-                .footer-bottom{
-                    width: 100%;
-                    display: flex !important;
-                    flex-direction: column !important;
-
-                   p{
-                    margin: 5px 0;
-                    font-size: 12px;
-                   }
-                   
+                h4 {
+                    margin-top: 35px;
+                    margin-bottom: 15px;
                 }
             }
 
+            .footer-two {
+                width: 100%;
+
+                h4 {
+                    margin-top: 35px;
+                    margin-bottom: 15px;
+                }
+            }
+        }
+
+        .footer-bottom {
+            width: 100%;
+            display: flex !important;
+            flex-direction: column !important;
+
+            p {
+                margin: 5px 0;
+                font-size: 12px;
+            }
+
+        }
+    }
+
 }
+
+@media screen and (max-width:992px) {
+
+    .header {
+        display: none;
+    }
+
+    .banner-box {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+
+        .banner-one {
+            width: 100% !important;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+
+
+
+
+            .creat-ui {
+                font-size: 48px !important;
+                padding-right: 0px !important;
+            }
+
+            .banner-box {
+                margin-top: 20px;
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .banner-git {
+                justify-content: center;
+            }
+        }
+
+        .banner-two {
+            width: 70% !important;
+        }
+    }
+
+    #about {
+
+        .web-heading {
+
+            p {
+                font-size: 12px;
+            }
+
+            h2 {
+                font-size: 33px;
+            }
+
+        }
+
+        .about_ziro {
+            width: 100%;
+            flex-direction: column;
+
+            .about_one {
+                width: 100%;
+            }
+
+            .about_two {
+                width: 100%;
+            }
+        }
+
+
+
+
+    }
+
+    #skills {
+
+
+        .skills2 {
+
+            .web-heading {
+
+                p {
+                    font-size: 12px;
+                }
+
+                h2 {
+                    font-size: 33px;
+                }
+
+            }
+
+            .skill-box {
+                width: 100%;
+
+                .skill4 {
+                    width: 48%;
+
+                    .skill8 {
+                        flex-wrap: wrap;
+                    }
+                }
+            }
+        }
+    }
+
+    #services {
+        width: 100%;
+
+        .services-box {
+            width: 100%;
+
+            .web-heading {
+
+                p {
+                    font-size: 12px;
+                }
+
+                h2 {
+                    font-size: 33px;
+                }
+
+            }
+
+            .services1 {
+                width: 100%;
+
+                .services2 {
+                    width: 48%;
+                }
+            }
+        }
+    }
+
+    .my-work {
+
+        .my-work1 {
+            width: 100%;
+
+            .web-heading {
+
+                p {
+                    font-size: 12px;
+                }
+
+                h2 {
+                    font-size: 33px;
+                }
+
+            }
+
+            .work-box {
+                width: 100%;
+                gap: 25px;
+                flex-wrap: wrap;
+
+
+                .work-box1 {
+                    width: 48%;
+                }
+            }
+        }
+    }
+
+    #Portfolio {
+        width: 100%;
+
+        .web-heading {
+
+            p {
+                font-size: 12px;
+            }
+
+            h2 {
+                font-size: 33px;
+            }
+
+        }
+
+        .tap-project {
+
+            .tab-button {
+                flex-wrap: wrap;
+            }
+
+            .all_project {
+                width: 100%;
+
+                .view-side-one {
+                    width: 48%;
+                }
+            }
+
+        }
+
+
+    }
+
+}
+
 
 
 
