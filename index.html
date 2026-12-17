@@ -70,11 +70,24 @@
 
                     </div>
 
+                    <div class="list-icon"> <i class="bi bi-list"></i> 
+                    <i class="bi bi-x-lg"></i>
+                    </div>
+
                 </div>
+
+                 <div class="menu-two"></div>
+
+
+                
+
 
             </div>
         </div>
     </div>
+
+
+
 
     <div class="banner">
 
@@ -3813,6 +3826,30 @@
             });
 
         });
+
+
+        $(document).ready(function(){
+  $(".list-icon").click(function(){
+    $(".menu-two").toggleClass("highlight");
+
+  });
+
+   $(".list-icon").click(function(){
+    $(".bi-list").toggleClass("hide");
+
+  });
+
+
+     $(".list-icon").click(function(){
+    $(".bi-x-lg").toggleClass("show");
+
+  });
+
+
+});
+
+
+
 
 
     </script>

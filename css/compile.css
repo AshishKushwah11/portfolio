@@ -243,6 +243,9 @@ html {
   box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
   margin-top: -4px !important;
 }
+.header .navbar .let .list-icon {
+  display: none;
+}
 
 .banner {
   width: 100%;
@@ -3082,7 +3085,55 @@ html {
 
 @media screen and (max-width: 767px) {
   .header {
+    position: relative;
+  }
+  .header .navbar .logo-box {
+    width: 60%;
+  }
+  .header .navbar .menu {
     display: none;
+  }
+  .header .navbar .let {
+    width: 40%;
+  }
+  .header .navbar .let .let-box {
+    display: none !important;
+  }
+  .header .navbar .let .list-icon {
+    float: right;
+    display: block;
+    border: 1px solid rgb(241, 236, 236);
+    padding: 2px 8px;
+    border-radius: 5px;
+  }
+  .header .navbar .let .list-icon i {
+    color: white;
+    float: right;
+    font-size: 30px;
+    padding: 0;
+  }
+  .header .navbar .let .list-icon .bi-x-lg {
+    display: none;
+  }
+  .header .navbar .let .list-icon .hide {
+    display: none;
+  }
+  .header .navbar .let .list-icon .show {
+    display: block !important;
+  }
+  .header .navbar .menu-two {
+    width: 100%;
+    height: 500px;
+    background-color: red;
+    position: absolute;
+    top: 73px;
+    left: 0;
+    transform: scale(0);
+    transform-origin: left;
+    transition: 0.3s;
+  }
+  .header .navbar .highlight {
+    transform: scale(1) !important;
   }
   .banner {
     width: 100%;
@@ -3105,7 +3156,7 @@ html {
     padding-right: 0;
     text-align: center;
     line-height: 50px;
-    font-size: 36px;
+    font-size: 36px !important;
   }
   .banner .banner-box .banner-one .hero-subtitle {
     font-size: 14px;
@@ -3122,6 +3173,8 @@ html {
   }
   .banner .banner-box .banner-one .banner-box {
     width: 70%;
+    display: flex;
+    flex-direction: column !important;
   }
   .banner .banner-box .banner-one .banner-box .banner-arrow span {
     color: white;
@@ -3132,13 +3185,13 @@ html {
     justify-content: center;
   }
   .banner .banner-box .banner-two {
-    width: 100%;
+    width: 100% !important;
   }
   .banner .banner-box .banner-two .ui-image {
     width: 85%;
   }
   .banner .banner-box .banner-two .ui-image img {
-    height: 300px !important;
+    height: 350px !important;
   }
   .banner .banner-box .banner-two .ui-image .banner-ui {
     right: 21px;
@@ -3233,17 +3286,81 @@ html {
   #Portfolio .web-heading h2 {
     font-size: 33px;
   }
+  #Portfolio .tap-project {
+    width: 100%;
+  }
   #Portfolio .tap-project .tab-button {
     flex-wrap: wrap !important;
   }
-  #Portfolio .tap-project .all_project .view-side-one {
+  #Portfolio .tap-project .all_project {
     width: 100%;
+  }
+  #Portfolio .tap-project .all_project .view-side-one {
+    width: 100% !important;
   }
   #Portfolio .tap-project .all_project .view-side-one .use-tech2 .view_pro {
     padding: 11px 15px;
   }
   #Portfolio .tap-project .all_project .view-side-one .use-tech .use-tech-one {
     padding: 3px 4px;
+  }
+  #Portfolio .tap-project .ui_design {
+    width: 100%;
+  }
+  #Portfolio .tap-project .ui_design .view-side-one {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .web_site {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap !important;
+  }
+  #Portfolio .tap-project .web_site .view-side-ziro {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .figma_html {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap !important;
+  }
+  #Portfolio .tap-project .figma_html .view-side-ziro {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .figma_html .view-side-ziro .view-side-one .use-tech {
+    flex-wrap: wrap;
+  }
+  #Portfolio .tap-project .figma_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
+    padding: 11px 12px !important;
+  }
+  #Portfolio .tap-project .psd_html {
+    width: 100%;
+  }
+  #Portfolio .tap-project .psd_html .view-side-ziro {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .psd_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
+    padding: 11px 12px !important;
+  }
+  #Portfolio .tap-project .psd_html .view-side-ziro .view-side-one .use-tech {
+    flex-wrap: wrap;
+  }
+  #Portfolio .tap-project .mail_temp {
+    width: 100%;
+  }
+  #Portfolio .tap-project .mail_temp .view-side-one {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .mail_temp .view-side-one .use-tech2 .view_pro {
+    padding: 11px 12px !important;
+  }
+  #Portfolio .tap-project .word_press {
+    width: 100%;
+  }
+  #Portfolio .tap-project .word_press .view-side-one {
+    width: 100% !important;
+  }
+  #Portfolio .tap-project .word_press .view-side-one .use-tech2 .view_pro {
+    padding: 11px 24px;
   }
   .Work {
     width: 100%;
@@ -3258,10 +3375,10 @@ html {
     width: 100%;
   }
   .Work .light .solve {
-    width: 100%;
+    width: 100% !important;
   }
   .Work .light .clean {
-    width: 100%;
+    width: 100% !important;
   }
   #experience .web-heading p {
     font-size: 12px;
@@ -3270,7 +3387,7 @@ html {
     font-size: 33px;
   }
   .experience-ui {
-    padding-left: 10px;
+    padding-left: 10px !important;
   }
   .experience-ui .experience-one {
     width: 100% !important;
@@ -3396,34 +3513,89 @@ html {
 }
 @media screen and (max-width: 992px) {
   .header {
+    position: relative;
+  }
+  .header .navbar .logo-box {
+    width: 60%;
+  }
+  .header .navbar .menu {
     display: none;
   }
-  .banner-box {
+  .header .navbar .let {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 40%;
+  }
+  .header .navbar .let .let-box {
+    display: block;
+    width: 50%;
+  }
+  .header .navbar .let .list-icon {
+    float: right;
+    display: block;
+    border: 1px solid rgb(241, 236, 236);
+    padding: 2px 8px;
+    border-radius: 5px;
+  }
+  .header .navbar .let .list-icon i {
+    color: white;
+    float: right;
+    font-size: 30px;
+    padding: 0;
+  }
+  .header .navbar .let .list-icon .bi-x-lg {
+    display: none;
+  }
+  .header .navbar .let .list-icon .hide {
+    display: none;
+  }
+  .header .navbar .let .list-icon .show {
+    display: block !important;
+  }
+  .header .navbar .menu-two {
+    width: 100%;
+    height: 500px;
+    background-color: red;
+    position: absolute;
+    top: 73px;
+    left: 0;
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: 0.3s;
+  }
+  .header .navbar .highlight {
+    transform: scaleY(1) !important;
+  }
+  .banner {
+    width: 100%;
+  }
+  .banner .banner-box {
     width: 100%;
     flex-direction: column;
     align-items: center;
   }
-  .banner-box .banner-one {
+  .banner .banner-box .banner-one {
     width: 100% !important;
     display: flex;
     align-items: center;
     flex-direction: column;
     text-align: center;
   }
-  .banner-box .banner-one .creat-ui {
-    font-size: 48px !important;
-    padding-right: 0px !important;
+  .banner .banner-box .banner-one .creat-ui {
+    font-size: 48px;
+    padding-right: 0px;
   }
-  .banner-box .banner-one .banner-box {
+  .banner .banner-box .banner-one .banner-box {
     margin-top: 20px;
     flex-direction: row;
     justify-content: center;
   }
-  .banner-box .banner-one .banner-git {
+  .banner .banner-box .banner-one .banner-git {
     justify-content: center;
   }
-  .banner-box .banner-two {
-    width: 70% !important;
+  .banner .banner-box .banner-two {
+    width: 70%;
   }
   #about .web-heading p {
     font-size: 12px;
@@ -3440,6 +3612,7 @@ html {
   }
   #about .about_ziro .about_two {
     width: 100%;
+    padding: 0;
   }
   #skills .skills2 .web-heading p {
     font-size: 12px;
@@ -3500,6 +3673,9 @@ html {
   #Portfolio .web-heading h2 {
     font-size: 33px;
   }
+  #Portfolio .tap-project {
+    width: 100%;
+  }
   #Portfolio .tap-project .tab-button {
     flex-wrap: wrap;
   }
@@ -3508,6 +3684,129 @@ html {
   }
   #Portfolio .tap-project .all_project .view-side-one {
     width: 48%;
+  }
+  #Portfolio .tap-project .ui_design {
+    width: 100%;
+  }
+  #Portfolio .tap-project .ui_design .view-side-one {
+    width: 48%;
+  }
+  #Portfolio .tap-project .ui_design .view-side-one .use-tech2 .view_pro {
+    padding: 11px 15px;
+  }
+  #Portfolio .tap-project .web_site {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #Portfolio .tap-project .web_site .view-side-ziro {
+    width: 48%;
+    padding: 0 !important;
+  }
+  #Portfolio .tap-project .web_site .view-side-ziro .view-side-one .use-tech2 .view_pro {
+    padding: 11px 17px;
+  }
+  #Portfolio .tap-project .figma_html {
+    width: 100%;
+  }
+  #Portfolio .tap-project .figma_html .view-side-ziro {
+    width: 50%;
+  }
+  #Portfolio .tap-project .figma_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
+    padding: 11px 24px;
+  }
+  #Portfolio .tap-project .psd_html {
+    width: 100%;
+  }
+  #Portfolio .tap-project .psd_html .view-side-ziro {
+    width: 50%;
+  }
+  #Portfolio .tap-project .psd_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
+    padding: 11px 24px;
+  }
+  #Portfolio .tap-project .mail_temp {
+    width: 100%;
+  }
+  #Portfolio .tap-project .mail_temp .view-side-one {
+    width: 50%;
+  }
+  #Portfolio .tap-project .mail_temp .view-side-one .use-tech2 .view_pro {
+    padding: 11px 24px;
+  }
+  #Portfolio .tap-project .word_press {
+    width: 100%;
+  }
+  #Portfolio .tap-project .word_press .view-side-one {
+    width: 50%;
+  }
+  #Portfolio .tap-project .word_press .view-side-one .use-tech2 .view_pro {
+    padding: 11px 24px;
+  }
+  .Work {
+    width: 100%;
+  }
+  .Work .web-heading p {
+    font-size: 12px;
+  }
+  .Work .web-heading h2 {
+    font-size: 33px;
+  }
+  .Work .light .solve {
+    width: 48%;
+  }
+  .Work .light .clean {
+    width: 48%;
+  }
+  #experience .web-heading p {
+    font-size: 12px;
+  }
+  #experience .web-heading h2 {
+    font-size: 33px;
+  }
+  #experience .experience-ui {
+    padding-left: 15px;
+  }
+  #experience .experience-ui .experience-one {
+    width: 100%;
+    padding: 0 0 0 40px;
+  }
+  #experience .experience-ui .Complete {
+    left: 6px;
+  }
+  #experience .experience-ui .Complete-one {
+    left: 6px;
+  }
+  #experience .experience-ui .Complete-two {
+    left: 6px;
+  }
+  #experience .experience-ui .Complete-three {
+    left: 6px;
+  }
+  #experience .experience-ui .Complete-for {
+    left: 6px;
+  }
+  #contact .web-heading p {
+    font-size: 12px;
+  }
+  #contact .web-heading h2 {
+    font-size: 33px;
+  }
+  #contact .contact-ziro {
+    flex-direction: column;
+  }
+  #contact .contact-ziro .contact-one {
+    width: 100%;
+  }
+  #contact .contact-ziro .contact-two {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 30px;
+  }
+  .footer .footer-box {
+    flex-wrap: wrap;
+  }
+  .footer .footer-box .footer-one {
+    width: 50%;
   }
 }
 
