@@ -76,7 +76,28 @@
 
                 </div>
 
-                 <div class="menu-two"></div>
+                 <div class="menu-two">
+
+
+                     <ul>
+
+                        <li class="home_two"><a href="" class="home"> Home </a></li>
+                        <li><a href="#about" class="about"> About </a></li>
+                        <li><a href="#skills" class="skills"> Skills </a></li>
+                        <li><a href="#services" class="services"> Services </a></li>
+
+                        <li><a href="#Portfolio" class="portfolio"> Portfolio </a></li>
+                        <li><a href="#experience" class="experience"> Experience </a></li>
+                        <li><a href="#contact" class="contact"> Contact </a></li>
+
+
+                    </ul>
+
+
+                    <button> <span>Let's tolk to</span> <i class="bi bi-arrow-right"></i> </button>
+
+
+                 </div>
 
 
                 
@@ -3817,6 +3838,21 @@
 
         $(document).ready(function () {
 
+            $(".menu-two ul li").click(function () {
+
+                $(".menu-two ul li").removeClass("active");
+
+                $(this).addClass("active");
+
+            });
+
+        });
+
+
+
+
+        $(document).ready(function () {
+
             $(".tab-button button").click(function () {
 
                 $(".tab-button button").removeClass("active");
@@ -3826,6 +3862,8 @@
             });
 
         });
+
+
 
 
         $(document).ready(function(){
