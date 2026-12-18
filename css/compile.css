@@ -2955,7 +2955,7 @@ html {
   color: #ffffff;
 }
 .footer .footer-box .footer-one .logo-box {
-  width: 10 0%;
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -3554,7 +3554,7 @@ html {
     flex-direction: column;
   }
   .footer .footer-box .footer-one {
-    width: 100%;
+    width: 100% !important;
   }
   .footer .footer-box .footer-one h4 {
     margin-top: 35px;
@@ -3826,6 +3826,7 @@ html {
   }
   #Portfolio .tap-project .web_site .view-side-ziro .view-side-one .use-tech2 .view_pro {
     padding: 11px 17px;
+    text-align: center;
   }
   #Portfolio .tap-project .figma_html {
     width: 100%;
@@ -3835,6 +3836,7 @@ html {
   }
   #Portfolio .tap-project .figma_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
     padding: 11px 24px;
+    text-align: center;
   }
   #Portfolio .tap-project .psd_html {
     width: 100%;
@@ -3844,6 +3846,7 @@ html {
   }
   #Portfolio .tap-project .psd_html .view-side-ziro .view-side-one .use-tech2 .view_pro {
     padding: 11px 24px;
+    text-align: center;
   }
   #Portfolio .tap-project .mail_temp {
     width: 100%;
@@ -3853,6 +3856,7 @@ html {
   }
   #Portfolio .tap-project .mail_temp .view-side-one .use-tech2 .view_pro {
     padding: 11px 24px;
+    text-align: center;
   }
   #Portfolio .tap-project .word_press {
     width: 100%;
@@ -3862,6 +3866,7 @@ html {
   }
   #Portfolio .tap-project .word_press .view-side-one .use-tech2 .view_pro {
     padding: 11px 24px;
+    text-align: center;
   }
   .Work {
     width: 100%;

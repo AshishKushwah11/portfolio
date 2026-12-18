@@ -4374,7 +4374,7 @@ $border-color1: #0b486c;
             color: #ffffff;
 
             .logo-box {
-                width: 10 0%;
+                width: 100%;
                 display: flex;
                 align-items: center;
                 gap: 12px;
@@ -5356,7 +5356,12 @@ $border-color1: #0b486c;
             flex-direction: column;
 
             .footer-one {
-                width: 100%;
+                width: 100% !important;
+
+
+                .logo-box{
+                    // width: 100% !important;
+                }
 
                 h4 {
                     margin-top: 35px;
@@ -5787,6 +5792,7 @@ $border-color1: #0b486c;
 
                             .view_pro {
                                 padding: 11px 17px;
+                                text-align: center;
                             }
 
 
@@ -5808,6 +5814,7 @@ $border-color1: #0b486c;
 
                             .view_pro {
                                 padding: 11px 24px;
+                                text-align: center;
                             }
 
                         }
@@ -5829,6 +5836,7 @@ $border-color1: #0b486c;
 
                             .view_pro {
                                 padding: 11px 24px;
+                                text-align: center;
                             }
 
                         }
@@ -5851,6 +5859,8 @@ $border-color1: #0b486c;
 
                         .view_pro {
                             padding: 11px 24px;
+                                text-align: center;
+
                         }
 
                     }
@@ -5873,6 +5883,8 @@ $border-color1: #0b486c;
 
                         .view_pro {
                             padding: 11px 24px;
+                                text-align: center;
+
                         }
 
                     }
