@@ -10,8 +10,24 @@ body {
   width: 100%;
 }
 
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080e1c;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00B8FF, #795CFF);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #795CFF, #00B8FF);
+}
+
 html {
   scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #00B8FF #080e1c;
 }
 
 .container {
@@ -858,7 +874,7 @@ html {
   border-radius: 12px;
 }
 #about .about_ziro .about_one .ashish_ui .dot-ui .const-ab p {
-  color: #3a3582;
+  color: #6f6ab6;
   margin: 4px;
 }
 #about .about_ziro .about_one .ashish_ui .dot-ui .const-ab p .con_st {
@@ -2914,27 +2930,29 @@ html {
   border-radius: 7px;
   font-size: 16px;
   transition: 0.3s;
+  cursor: pointer;
 }
 #contact .contact-ziro .contact-two .form .what .what-btn button:hover {
   box-shadow: 0 0 15px rgb(0, 183, 255), 0 0 30px rgba(121, 92, 255, 0.1);
-  border: 1px solid #0071b7 !important;
   margin-top: -5px !important;
 }
 #contact .contact-ziro .contact-two .form .what .what-btn-two {
   width: 50%;
   padding: 10px;
 }
-#contact .contact-ziro .contact-two .form .what .what-btn-two button {
-  width: 100%;
+#contact .contact-ziro .contact-two .form .what .what-btn-two a {
+  width: 100% !important;
   font-weight: 600;
   background-color: #068963;
   border: none;
   color: #ffffff;
-  padding: 20px 0;
+  padding: 20px 56px;
   border-radius: 7px;
   font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
 }
-#contact .contact-ziro .contact-two .form .what .what-btn-two button:hover {
+#contact .contact-ziro .contact-two .form .what .what-btn-two a:hover {
   background-color: rgb(16, 185, 129);
 }
 

@@ -16,9 +16,32 @@ body {
 
 
 
+::-webkit-scrollbar {
+    width: 6px;
+
+    &-track {
+        background: #080e1c;
+    }
+
+    &-thumb {
+        background: linear-gradient(180deg, #00B8FF, #795CFF);
+        border-radius: 10px;
+
+        &:hover {
+            background: linear-gradient(180deg, #795CFF, #00B8FF);
+        }
+    }
+}
+
+
+
+
+
 
 html {
     scroll-behavior: smooth;
+      scrollbar-width: thin;
+    scrollbar-color: #00B8FF #080e1c;
 }
 
 
@@ -1267,7 +1290,7 @@ $border-color1: #0b486c;
                         border-radius: 12px;
 
                         p {
-                            color: #3a3582;
+                            color: #6f6ab6;
 
                             margin: 4px;
 
@@ -4301,13 +4324,14 @@ $border-color1: #0b486c;
                             border-radius: 7px;
                             font-size: 16px;
                             transition: 0.3s;
+                            cursor: pointer;
 
 
                             &:hover {
                                 box-shadow:
                                     0 0 15px rgb(0, 183, 255),
                                     0 0 30px rgba(121, 92, 255, 0.10);
-                                border: 1px solid #0071b7 !important;
+                                // border: 1px solid #0071b7 !important;
                                 margin-top: -5px !important;
                             }
 
@@ -4321,15 +4345,18 @@ $border-color1: #0b486c;
                         width: 50%;
                         padding: 10px;
 
-                        button {
-                            width: 100%;
+                        a {
+                            width: 100% !important;
                             font-weight: 600;
                             background-color: #068963;
                             border: none;
                             color: #ffffff;
-                            padding: 20px 0;
+                            padding: 20px 56px;
                             border-radius: 7px;
                             font-size: 16px;
+                            cursor: pointer;
+                            text-decoration: none;
+
 
                             &:hover {
                                 background-color: rgb(16 185 129);
@@ -5359,7 +5386,7 @@ $border-color1: #0b486c;
                 width: 100% !important;
 
 
-                .logo-box{
+                .logo-box {
                     // width: 100% !important;
                 }
 
@@ -5859,7 +5886,7 @@ $border-color1: #0b486c;
 
                         .view_pro {
                             padding: 11px 24px;
-                                text-align: center;
+                            text-align: center;
 
                         }
 
@@ -5883,7 +5910,7 @@ $border-color1: #0b486c;
 
                         .view_pro {
                             padding: 11px 24px;
-                                text-align: center;
+                            text-align: center;
 
                         }
 
