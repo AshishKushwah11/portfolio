@@ -6,6 +6,8 @@ body {
   font-family: "Inter", sans-serif;
   margin: 0;
   padding: 0;
+  display: inline-block;
+  width: 100%;
 }
 
 html {
@@ -233,16 +235,17 @@ html {
   display: flex;
   justify-content: end;
 }
-.header .navbar .let .let-box button {
+.header .navbar .let .let-box a {
   padding: 10px 20px;
   background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
   border-radius: 6px;
   border: none;
   font-weight: 600;
   transition: 0.4s;
+  text-decoration: none;
   color: #ffffff;
 }
-.header .navbar .let .let-box button:hover {
+.header .navbar .let .let-box a:hover {
   box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
   margin-top: -4px !important;
 }
@@ -250,22 +253,22 @@ html {
   display: none;
 }
 
-.banner {
+#home {
   width: 100%;
   background-color: #0e1228;
   background-image: linear-gradient(rgba(255, 255, 255, 0) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: 40px 40px;
   padding: 43px 0 130px 0;
 }
-.banner .banner-box {
+#home .banner-box {
   width: 100%;
   display: flex;
 }
-.banner .banner-box .banner-one {
+#home .banner-box .banner-one {
   width: 60%;
   padding: 10px 0;
 }
-.banner .banner-box .banner-one .hello {
+#home .banner-box .banner-one .hello {
   width: 30%;
   display: flex;
   align-items: center;
@@ -276,7 +279,7 @@ html {
   color: #17a6ff;
   font-weight: 600;
 }
-.banner .banner-box .banner-one .hello .hello-key {
+#home .banner-box .banner-one .hello .hello-key {
   width: 20px;
   height: 20px;
   border-radius: 50%;
@@ -299,10 +302,10 @@ html {
     transform: scale(1);
   }
 }
-.banner .banner-box .banner-one .hello p {
+#home .banner-box .banner-one .hello p {
   margin: 0px 0;
 }
-.banner .banner-box .banner-one .creat-ui {
+#home .banner-box .banner-one .creat-ui {
   font-size: 60px;
   font-weight: 900;
   padding-right: 50px;
@@ -310,23 +313,23 @@ html {
   line-height: 60px;
   margin: 25px 0px;
 }
-.banner .banner-box .banner-one .creat-ui .creat-ux {
+#home .banner-box .banner-one .creat-ui .creat-ux {
   background: linear-gradient(135deg, #00B8FF 0%, #795CFF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
-.banner .banner-box .banner-one .hero-subtitle {
+#home .banner-box .banner-one .hero-subtitle {
   display: inline-flex;
   align-items: center;
   font-size: 18px;
   line-height: 1.4;
 }
-.banner .banner-box .banner-one .hero-subtitle .static-text {
+#home .banner-box .banner-one .hero-subtitle .static-text {
   color: #94a3b8;
   font-weight: 400;
 }
-.banner .banner-box .banner-one .hero-subtitle .typing-text {
+#home .banner-box .banner-one .hero-subtitle .typing-text {
   position: relative;
   display: inline-block;
   color: #0ea5e9;
@@ -338,7 +341,7 @@ html {
   max-width: fit-content;
   animation: typingWidth 12s infinite, blinkCursor 0.7s step-end infinite;
 }
-.banner .banner-box .banner-one .hero-subtitle .typing-text::before {
+#home .banner-box .banner-one .hero-subtitle .typing-text::before {
   content: "Figma & PSD to HTML Specialist";
   animation: changeWord 12s infinite;
 }
@@ -405,16 +408,16 @@ html {
     width: 0ch;
   }
 }
-.banner .banner-box .banner-one .digital {
+#home .banner-box .banner-one .digital {
   font-size: 18px;
   color: rgb(160, 174, 192);
 }
-.banner .banner-box .banner-one .banner-box {
+#home .banner-box .banner-one .banner-box {
   width: 100%;
   display: flex;
   gap: 20px;
 }
-.banner .banner-box .banner-one .banner-box .banner-button-one {
+#home .banner-box .banner-one .banner-box .banner-a-one {
   padding: 16px 25px;
   background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
   border-radius: 6px;
@@ -423,17 +426,18 @@ html {
   color: #ffffff;
   font-size: 16px;
   cursor: pointer;
-  height: 52px;
   transition: 0.3s;
+  text-decoration: none;
+  text-align: center;
 }
-.banner .banner-box .banner-one .banner-box .banner-button-one:hover {
+#home .banner-box .banner-one .banner-box .banner-a-one:hover {
   box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
   margin-top: -4px !important;
 }
-.banner .banner-box .banner-one .banner-box .banner-button-one i {
+#home .banner-box .banner-one .banner-box .banner-a-one i {
   margin-left: 10px;
 }
-.banner .banner-box .banner-one .banner-box .banner-arrow {
+#home .banner-box .banner-one .banner-box .banner-arrow {
   padding: 16px 25px;
   border: 1px solid rgb(45, 57, 85);
   border-radius: 6px;
@@ -442,21 +446,23 @@ html {
   font-size: 16px;
   text-decoration: none;
   cursor: pointer;
-  height: 52px;
   text-decoration: none;
+  text-align: center;
 }
-.banner .banner-box .banner-one .banner-box .banner-arrow:hover {
+#home .banner-box .banner-one .banner-box .banner-arrow:hover {
   border: 1px solid #7361ff !important;
   box-shadow: inset 0px 2px 55px rgba(115, 97, 255, 0.3607843137);
 }
-.banner .banner-box .banner-one .banner-box .banner-arrow i {
+#home .banner-box .banner-one .banner-box .banner-arrow i {
   margin-left: 10px;
   color: #17a6ff;
 }
-.banner .banner-box .banner-one .banner-box .banner-arrow span {
+#home .banner-box .banner-one .banner-box .banner-arrow span {
   color: white;
+  text-align: center;
+  display: inline-block;
 }
-.banner .banner-box .banner-one .banner-box .banner-let {
+#home .banner-box .banner-one .banner-box .banner-let {
   padding: 16px 25px;
   border: 1px solid #06619a;
   border-radius: 6px;
@@ -465,25 +471,25 @@ html {
   font-size: 16px;
   text-decoration: none;
   cursor: pointer;
-  height: 52px;
+  text-align: center;
   transition: 0.3s;
   text-decoration: none;
 }
-.banner .banner-box .banner-one .banner-box .banner-let:hover {
+#home .banner-box .banner-one .banner-box .banner-let:hover {
   box-shadow: 0 0 7px rgba(0, 183, 255, 0.507), 0 0 30px rgba(121, 92, 255, 0.1);
   border: 1px solid #09b2ff !important;
   margin-top: -4px !important;
   box-shadow: inset 0px 0px 212px rgba(8, 177, 255, 0.18);
 }
-.banner .banner-box .banner-one .banner-box .banner-let i {
+#home .banner-box .banner-one .banner-box .banner-let i {
   margin-left: 10px;
   color: #17a6ff;
   color: rgb(121, 92, 255);
 }
-.banner .banner-box .banner-one .banner-box .banner-let span {
+#home .banner-box .banner-one .banner-box .banner-let span {
   color: white;
 }
-.banner .banner-box .banner-one .banner-git {
+#home .banner-box .banner-one .banner-git {
   width: 100%;
   display: flex;
   color: white;
@@ -491,33 +497,33 @@ html {
   gap: 15px;
   margin-top: 40px;
 }
-.banner .banner-box .banner-one .banner-git p {
+#home .banner-box .banner-one .banner-git p {
   color: #b2b2b2;
   font-size: 12px;
   text-transform: uppercase;
   font-weight: 600;
 }
-.banner .banner-box .banner-one .banner-git a {
+#home .banner-box .banner-one .banner-git a {
   border: 1px solid #2d2d2d;
   padding: 8px 11px;
   border-radius: 5px;
   background-color: #0d182a;
   transition: 0.4s;
 }
-.banner .banner-box .banner-one .banner-git a:hover {
+#home .banner-box .banner-one .banner-git a:hover {
   border: 1px solid #00a2ff !important;
   margin-top: -10px !important;
   color: #17a6ff !important;
   box-shadow: 0 0px 80px rgb(0, 183, 255), 0px 0px 2px rgba(122, 92, 255, 0.61);
 }
-.banner .banner-box .banner-one .banner-git a i {
+#home .banner-box .banner-one .banner-git a i {
   color: white;
   font-size: 18px;
 }
-.banner .banner-box .banner-one .banner-git a i:hover {
+#home .banner-box .banner-one .banner-git a i:hover {
   color: #00B8FF;
 }
-.banner .banner-box .banner-two {
+#home .banner-box .banner-two {
   width: 40%;
   display: flex;
   align-items: center;
@@ -525,7 +531,7 @@ html {
   position: relative;
   padding-bottom: 50px;
 }
-.banner .banner-box .banner-two .ui-image {
+#home .banner-box .banner-two .ui-image {
   width: 75%;
   border: 1px solid #363f55;
   margin-top: 50px;
@@ -535,13 +541,13 @@ html {
   position: relative;
   transition: 0.3s;
 }
-.banner .banner-box .banner-two .ui-image img {
+#home .banner-box .banner-two .ui-image img {
   width: 100%;
   height: 450px;
   object-fit: cover;
   border-radius: 7px;
 }
-.banner .banner-box .banner-two .ui-image .banner-ui {
+#home .banner-box .banner-two .ui-image .banner-ui {
   width: 85%;
   border: 1px solid #0b486c;
   color: #ffffff;
@@ -555,7 +561,7 @@ html {
   font-weight: 500;
   background-color: #343d4d;
 }
-.banner .banner-box .banner-two .ui-image .banner-ui .banner-ab {
+#home .banner-box .banner-two .ui-image .banner-ui .banner-ab {
   border: 1px solid rgb(52, 211, 153);
   width: 100px;
   display: flex;
@@ -570,19 +576,19 @@ html {
   background-color: #203f41;
   color: rgb(52, 211, 153);
 }
-.banner .banner-box .banner-two .ui-image .banner-ui .banner-ab .banner-ani {
+#home .banner-box .banner-two .ui-image .banner-ui .banner-ab .banner-ani {
   width: 8px;
   height: 8px;
   background-color: rgb(52, 211, 153);
   border-radius: 10px;
 }
-.banner .banner-box .banner-two .ui-image .banner-ui .banner-ab p {
+#home .banner-box .banner-two .ui-image .banner-ui .banner-ab p {
   margin: 0;
 }
-.banner .banner-box .banner-two .ui-image .banner-ui .end_ux {
+#home .banner-box .banner-two .ui-image .banner-ui .end_ux {
   color: #00a2ff !important;
 }
-.banner .banner-box .banner-two .figma {
+#home .banner-box .banner-two .figma {
   width: 100px;
   border: 1px solid #0b486c;
   color: #ffffff;
@@ -600,11 +606,11 @@ html {
   background-color: rgba(52, 61, 77, 0.3882352941);
   animation: figma_down 6s ease-in-out infinite;
 }
-.banner .banner-box .banner-two .figma img {
+#home .banner-box .banner-two .figma img {
   width: 22%;
   height: 22px;
 }
-.banner .banner-box .banner-two .banner-ht {
+#home .banner-box .banner-two .banner-ht {
   border: 1px solid #0b486c;
   color: #ffffff;
   display: flex;
@@ -621,11 +627,11 @@ html {
   background-color: #343d4d;
   animation: figma_down 6s ease-in-out infinite;
 }
-.banner .banner-box .banner-two .banner-ht img {
+#home .banner-box .banner-two .banner-ht img {
   width: 22%;
   height: 22px;
 }
-.banner .banner-box .banner-two .banner-js {
+#home .banner-box .banner-two .banner-js {
   border: 1px solid #0b486c;
   color: #ffffff;
   display: flex;
@@ -642,7 +648,7 @@ html {
   font-weight: 600;
   animation: js_down 5s ease-in-out infinite;
 }
-.banner .banner-box .banner-two .banner-js .js-box {
+#home .banner-box .banner-two .banner-js .js-box {
   width: 20px;
   height: 20px;
   background-color: #facc15;
@@ -655,7 +661,7 @@ html {
   padding-right: 2px;
   border-radius: 3px;
 }
-.banner .banner-box .banner-two .Pixel {
+#home .banner-box .banner-two .Pixel {
   width: 150px;
   border: 1px solid #0b486c;
   color: #ffffff;
@@ -673,7 +679,7 @@ html {
   background-color: #343d4d;
   animation: pixel_down 6s ease-in-out infinite;
 }
-.banner .banner-box .banner-two .Pixel img {
+#home .banner-box .banner-two .Pixel img {
   width: 25%;
   height: 32px;
 }
@@ -1081,10 +1087,11 @@ html {
   display: flex;
   gap: 17px;
   margin-top: 17px;
+  flex-wrap: wrap;
 }
 #skills .skills2 .skill-box .skill4 .skill8 .skill9 {
   width: auto;
-  height: 35px;
+  text-align: center;
   border: 1px solid #0b486c;
   color: #ffffff;
   display: flex;
@@ -1311,7 +1318,6 @@ html {
   background-color: #101a2e;
   padding: 15px 22px;
   border-radius: 5px;
-  height: 47px;
   cursor: pointer;
   transition: 0.3s;
 }
@@ -1453,11 +1459,12 @@ html {
   font-weight: 700;
   background: linear-gradient(135deg, #00B8FF, #795CFF);
   color: #ffffff;
+  text-align: center;
 }
 #Portfolio .tap-project .all_project .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -1609,7 +1616,7 @@ html {
 #Portfolio .tap-project .ui_design .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -1769,7 +1776,7 @@ html {
 #Portfolio .tap-project .web_site .view-side-ziro .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -1927,7 +1934,7 @@ html {
 #Portfolio .tap-project .figma_html .view-side-ziro .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -2085,7 +2092,7 @@ html {
 #Portfolio .tap-project .psd_html .view-side-ziro .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -2237,7 +2244,7 @@ html {
 #Portfolio .tap-project .mail_temp .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -2394,7 +2401,7 @@ html {
 #Portfolio .tap-project .word_press .view-side-one .use-tech2 .demo {
   border: 1px solid #363f55;
   text-decoration: none;
-  height: 32px;
+  text-align: center;
   border-radius: 5px;
   font-size: 12px;
   padding: 6px;
@@ -3088,7 +3095,10 @@ html {
 
 @media screen and (max-width: 767px) {
   .header {
-    position: relative;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 99;
   }
   .header .navbar .logo-box {
     width: 60%;
@@ -3169,7 +3179,7 @@ html {
     position: relative;
     font-weight: 500;
   }
-  .header .navbar .menu-two button {
+  .header .navbar .menu-two .tolk-to {
     padding: 15px 109px;
     background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
     border-radius: 6px;
@@ -3179,82 +3189,83 @@ html {
     color: #ffffff;
     font-size: 16px;
     margin-top: 15px;
+    text-decoration: none;
   }
-  .header .navbar .menu-two button:hover {
+  .header .navbar .menu-two .tolk-to:hover {
     box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
     margin-top: -4px !important;
   }
-  .header .navbar .menu-two button:hover i {
+  .header .navbar .menu-two .tolk-to:hover i {
     font-size: 20px !important;
   }
   .header .navbar .highlight {
     transform: scaleY(1) !important;
   }
-  .banner {
+  #home {
     width: 100%;
     padding: 43px 0 100px 0;
   }
-  .banner .banner-box {
+  #home .banner-box {
     flex-direction: column;
   }
-  .banner .banner-box .banner-one {
+  #home .banner-box .banner-one {
     width: 100%;
     align-items: center;
     display: flex;
     flex-direction: column;
   }
-  .banner .banner-box .banner-one .hello {
+  #home .banner-box .banner-one .hello {
     width: 70%;
     padding: 9px 20px;
   }
-  .banner .banner-box .banner-one .creat-ui {
+  #home .banner-box .banner-one .creat-ui {
     padding-right: 0;
     text-align: center;
     line-height: 50px;
     font-size: 36px !important;
   }
-  .banner .banner-box .banner-one .hero-subtitle {
+  #home .banner-box .banner-one .hero-subtitle {
     font-size: 14px;
     line-height: 1.5;
     flex-wrap: wrap;
   }
-  .banner .banner-box .banner-one .hero-subtitle .typing-text {
+  #home .banner-box .banner-one .hero-subtitle .typing-text {
     border-right-width: 2px;
     padding-right: 2px;
   }
-  .banner .banner-box .banner-one .digital {
+  #home .banner-box .banner-one .digital {
     font-size: 16px;
     text-align: center;
   }
-  .banner .banner-box .banner-one .banner-box {
+  #home .banner-box .banner-one .banner-box {
     width: 70%;
     display: flex;
     flex-direction: column !important;
   }
-  .banner .banner-box .banner-one .banner-box .banner-arrow span {
+  #home .banner-box .banner-one .banner-box .banner-arrow span {
     color: white;
     display: inline-block;
     margin-left: 5px;
   }
-  .banner .banner-box .banner-one .banner-git {
+  #home .banner-box .banner-one .banner-git {
     justify-content: center;
   }
-  .banner .banner-box .banner-two {
+  #home .banner-box .banner-two {
     width: 100% !important;
   }
-  .banner .banner-box .banner-two .ui-image {
+  #home .banner-box .banner-two .ui-image {
     width: 85%;
   }
-  .banner .banner-box .banner-two .ui-image img {
+  #home .banner-box .banner-two .ui-image img {
     height: 350px !important;
   }
-  .banner .banner-box .banner-two .ui-image .banner-ui {
+  #home .banner-box .banner-two .ui-image .banner-ui {
     right: 21px;
   }
-  .banner .banner-box .banner-two .ui-image .banner-ui .banner-ab {
+  #home .banner-box .banner-two .ui-image .banner-ui .banner-ab {
     width: 86px;
   }
-  .banner .banner-box .banner-two .ui-image .banner-ui .end_ux {
+  #home .banner-box .banner-two .ui-image .banner-ui .end_ux {
     max-width: 115px;
   }
   #about .web-heading p {
@@ -3584,7 +3595,7 @@ html {
   }
   .header .navbar .let .let-box {
     display: block;
-    width: 50%;
+    width: 55%;
   }
   .header .navbar .let .list-icon {
     float: right;
@@ -3653,8 +3664,8 @@ html {
     position: relative;
     font-weight: 500;
   }
-  .header .navbar .menu-two button {
-    width: 100%;
+  .header .navbar .menu-two .tolk-to {
+    width: 100% !important;
     padding: 15px 0;
     background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
     border-radius: 6px;
@@ -3664,45 +3675,47 @@ html {
     color: #ffffff;
     font-size: 16px;
     margin-top: 15px;
+    display: block;
+    text-align: center;
   }
-  .header .navbar .menu-two button:hover {
+  .header .navbar .menu-two .tolk-to:hover {
     box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
     margin-top: -4px !important;
   }
-  .header .navbar .menu-two button:hover i {
+  .header .navbar .menu-two .tolk-to:hover i {
     font-size: 20px !important;
   }
   .header .navbar .highlight {
     transform: scaleY(1) !important;
   }
-  .banner {
+  #home {
     width: 100%;
   }
-  .banner .banner-box {
+  #home .banner-box {
     width: 100%;
     flex-direction: column;
     align-items: center;
   }
-  .banner .banner-box .banner-one {
+  #home .banner-box .banner-one {
     width: 100% !important;
     display: flex;
     align-items: center;
     flex-direction: column;
     text-align: center;
   }
-  .banner .banner-box .banner-one .creat-ui {
+  #home .banner-box .banner-one .creat-ui {
     font-size: 48px;
     padding-right: 0px;
   }
-  .banner .banner-box .banner-one .banner-box {
+  #home .banner-box .banner-one .banner-box {
     margin-top: 20px;
     flex-direction: row;
     justify-content: center;
   }
-  .banner .banner-box .banner-one .banner-git {
+  #home .banner-box .banner-one .banner-git {
     justify-content: center;
   }
-  .banner .banner-box .banner-two {
+  #home .banner-box .banner-two {
     width: 70%;
   }
   #about .web-heading p {

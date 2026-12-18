@@ -6,6 +6,8 @@ body {
     font-family: "Inter", sans-serif;
     margin: 0;
     padding: 0;
+    display: inline-block;
+    width: 100%;
 
 
 
@@ -349,13 +351,14 @@ $border-color1: #0b486c;
                 display: flex;
                 justify-content: end;
 
-                button {
+                a {
                     padding: 10px 20px;
                     background: $tertiary;
                     border-radius: 6px;
                     border: none;
                     font-weight: 600;
                     transition: 0.4s;
+                    text-decoration: none;
 
 
                     color: #ffffff;
@@ -380,7 +383,7 @@ $border-color1: #0b486c;
     }
 }
 
-.banner {
+#home {
     width: 100%;
     background-color: $bg-color1;
     background-image:
@@ -625,7 +628,7 @@ $border-color1: #0b486c;
                 gap: 20px;
 
 
-                .banner-button-one {
+                .banner-a-one {
                     padding: 16px 25px;
                     background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
                     border-radius: 6px;
@@ -634,8 +637,10 @@ $border-color1: #0b486c;
                     color: #ffffff;
                     font-size: 16px;
                     cursor: pointer;
-                    height: 52px;
+                    // height: 52px;
                     transition: 0.3s;
+                    text-decoration: none;
+                    text-align: center;
 
                     // box-shadow: 0 4px 33px rgb(0 183 255 / 74%), 0px 0px 2px rgba(122, 92, 255, 0.61);
 
@@ -665,8 +670,9 @@ $border-color1: #0b486c;
                     font-size: 16px;
                     text-decoration: none;
                     cursor: pointer;
-                    height: 52px;
+                    // height: 52px;
                     text-decoration: none;
+                    text-align: center;
 
 
                     &:hover {
@@ -681,6 +687,8 @@ $border-color1: #0b486c;
 
                     span {
                         color: white;
+                        text-align: center;
+                        display: inline-block;
 
                     }
 
@@ -700,7 +708,9 @@ $border-color1: #0b486c;
                     font-size: 16px;
                     text-decoration: none;
                     cursor: pointer;
-                    height: 52px;
+                    // height: 52px;
+
+                    text-align: center;
 
                     transition: 0.3s;
 
@@ -1611,12 +1621,14 @@ $border-color1: #0b486c;
                     gap: 17px;
 
                     margin-top: 17px;
+                    flex-wrap: wrap;
 
 
 
                     .skill9 {
                         width: auto;
-                        height: 35px;
+                        // height: 35px;
+                        text-align: center;
                         border: 1px solid #0b486c;
                         color: #ffffff;
                         display: flex;
@@ -1924,51 +1936,6 @@ $border-color1: #0b486c;
 
 
 
-        // .tab-button {
-        //     width: 100%;
-        //     margin-bottom: 50px;
-        //     display: flex;
-        //     gap: 15px;
-        //     justify-content: center;
-
-
-
-        //     button {
-        //         border: 1px solid #363f55;
-        //         color: #ffffff;
-        //         font-weight: 600;
-        //         background-color: #101a2e;
-        //         padding: 15px 22px;
-        //         border-radius: 5px;
-        //         // height: 47px;
-
-        //         &.active {
-        //             background: linear-gradient(135deg, #00B8FF, #795CFF);
-        //             // color: #fff;
-        //             border-color: transparent;
-        //             transition: 0.3s;
-
-
-        //             &:hover {
-        //             background: linear-gradient(135deg, #00B8FF, #795CFF);
-
-        //                 border: none;
-        //                 outline: none;
-        //                 box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
-        //             }
-        //         }
-
-        //         &:hover {
-
-        //             border-color: #00B8FF;
-        //             // margin-top: -4px;
-        //         }
-        //     }
-        // }
-
-
-
-
 
         .tab-button {
             width: 100%;
@@ -1984,7 +1951,7 @@ $border-color1: #0b486c;
                 background-color: #101a2e;
                 padding: 15px 22px;
                 border-radius: 5px;
-                height: 47px;
+                // height: 47px;
                 cursor: pointer;
                 transition: 0.3s;
 
@@ -2194,12 +2161,14 @@ $border-color1: #0b486c;
                         // background-color:linear-gradient(116deg, rgba(15, 173, 255, 1) 0%, rgba(106, 104, 255, 1) 94%) !important;
                         background: linear-gradient(135deg, #00B8FF, #795CFF);
                         color: #ffffff;
+                        text-align: center;
                     }
 
                     .demo {
                         border: 1px solid #363f55;
                         text-decoration: none;
-                        height: 32px;
+                        // height: 32px;
+                        text-align: center;
                         border-radius: 5px;
                         font-size: 12px;
                         padding: 6px;
@@ -2422,7 +2391,8 @@ $border-color1: #0b486c;
                     .demo {
                         border: 1px solid #363f55;
                         text-decoration: none;
-                        height: 32px;
+                        // height: 32px;
+                        text-align: center;
                         border-radius: 5px;
                         font-size: 12px;
                         padding: 6px;
@@ -2657,7 +2627,8 @@ $border-color1: #0b486c;
                         .demo {
                             border: 1px solid #363f55;
                             text-decoration: none;
-                            height: 32px;
+                            // height: 32px;
+                            text-align: center;
                             border-radius: 5px;
                             font-size: 12px;
                             padding: 6px;
@@ -2893,7 +2864,8 @@ $border-color1: #0b486c;
                         .demo {
                             border: 1px solid #363f55;
                             text-decoration: none;
-                            height: 32px;
+                            // height: 32px;
+                            text-align: center;
                             border-radius: 5px;
                             font-size: 12px;
                             padding: 6px;
@@ -3128,7 +3100,8 @@ $border-color1: #0b486c;
                         .demo {
                             border: 1px solid #363f55;
                             text-decoration: none;
-                            height: 32px;
+                            // height: 32px;
+                            text-align: center;
                             border-radius: 5px;
                             font-size: 12px;
                             padding: 6px;
@@ -3356,7 +3329,8 @@ $border-color1: #0b486c;
                     .demo {
                         border: 1px solid #363f55;
                         text-decoration: none;
-                        height: 32px;
+                        // height: 32px;
+                        text-align: center;
                         border-radius: 5px;
                         font-size: 12px;
                         padding: 6px;
@@ -3587,7 +3561,8 @@ $border-color1: #0b486c;
                     .demo {
                         border: 1px solid #363f55;
                         text-decoration: none;
-                        height: 32px;
+                        // height: 32px;
+                        text-align: center;
                         border-radius: 5px;
                         font-size: 12px;
                         padding: 6px;
@@ -4606,7 +4581,11 @@ $border-color1: #0b486c;
 @media screen and (max-width:767px) {
 
     .header {
-        position: relative;
+        // position: relative;
+        position: sticky;
+        top: 0;
+        left: 0;
+        z-index: 99;
 
         .navbar {
 
@@ -4662,8 +4641,8 @@ $border-color1: #0b486c;
             .menu-two {
 
                 width: 100%;
-                
-                padding-bottom:20px !important ;
+
+                padding-bottom: 20px !important;
                 background-color: #0f1a2d !important;
                 position: absolute;
                 top: 73px;
@@ -4688,14 +4667,14 @@ $border-color1: #0b486c;
                     li {
                         padding: 15px 15px;
                         border-radius: 5px;
-                        
 
-                        &.active{
-                                                    background-color: #1b2638 !important;
-                        background-color: #1b2638 !important;
+
+                        &.active {
+                            background-color: #1b2638 !important;
+                            background-color: #1b2638 !important;
 
                         }
-                        
+
 
                         list-style: none;
                         position: relative;
@@ -4721,16 +4700,16 @@ $border-color1: #0b486c;
                         position: relative;
                         font-weight: 500;
                         // background-color: #1b2638 !important;
-                        
-                        
-                        
+
+
+
 
                     }
 
 
                 }
 
-                button {
+                .tolk-to {
                     padding: 15px 109px;
                     background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
                     border-radius: 6px;
@@ -4740,6 +4719,7 @@ $border-color1: #0b486c;
                     color: #ffffff;
                     font-size: 16px;
                     margin-top: 15px;
+                    text-decoration: none;
 
                     &:hover {
                         box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
@@ -4769,7 +4749,7 @@ $border-color1: #0b486c;
 
     }
 
-    .banner {
+    #home {
         width: 100%;
         padding: 43px 0 100px 0;
 
@@ -5434,7 +5414,7 @@ $border-color1: #0b486c;
 
                 .let-box {
                     display: block;
-                    width: 50%;
+                    width: 55%;
                 }
 
                 .list-icon {
@@ -5471,8 +5451,8 @@ $border-color1: #0b486c;
             .menu-two {
 
                 width: 100%;
-                
-                padding-bottom:20px !important ;
+
+                padding-bottom: 20px !important;
                 background-color: #0f1a2d !important;
                 position: absolute;
                 top: 73px;
@@ -5498,12 +5478,12 @@ $border-color1: #0b486c;
                         padding: 15px 15px;
                         border-radius: 5px;
 
-                        &.active{
-                                                    background-color: #1b2638 !important;
-                        background-color: #1b2638 !important;
+                        &.active {
+                            background-color: #1b2638 !important;
+                            background-color: #1b2638 !important;
 
                         }
-                        
+
 
                         list-style: none;
                         position: relative;
@@ -5529,17 +5509,17 @@ $border-color1: #0b486c;
                         position: relative;
                         font-weight: 500;
                         // background-color: #1b2638 !important;
-                        
-                        
-                        
+
+
+
 
                     }
 
 
                 }
 
-                button {
-                    width: 100%;
+                .tolk-to {
+                    width: 100% !important;
                     padding: 15px 0;
                     background: linear-gradient(116deg, rgb(15, 173, 255) 0%, rgb(106, 104, 255) 94%);
                     border-radius: 6px;
@@ -5549,6 +5529,8 @@ $border-color1: #0b486c;
                     color: #ffffff;
                     font-size: 16px;
                     margin-top: 15px;
+                    display: block;
+                    text-align: center;
 
                     &:hover {
                         box-shadow: 0 4px 24px rgba(0, 183, 255, 0.7), 0px 0px 2px rgba(122, 92, 255, 0.61);
@@ -5577,7 +5559,7 @@ $border-color1: #0b486c;
 
     }
 
-    .banner {
+    #home {
 
         width: 100%;
 
