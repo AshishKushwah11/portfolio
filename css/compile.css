@@ -2915,6 +2915,7 @@ html {
   width: 100%;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 #contact .contact-ziro .contact-two .form .what .what-btn {
   width: 50%;
@@ -3558,12 +3559,20 @@ html {
   }
   #contact .contact-ziro .contact-two .form .what {
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
   }
   #contact .contact-ziro .contact-two .form .what .what-btn {
     width: 100%;
   }
   #contact .contact-ziro .contact-two .form .what .what-btn-two {
     width: 100%;
+    margin-top: 20px;
+    text-align: center;
+  }
+  #contact .contact-ziro .contact-two .form .what .what-btn-two a {
+    width: 100%;
+    padding: 20px 39px;
   }
   .footer {
     width: 100%;

@@ -4308,6 +4308,7 @@ $border-color1: #0b486c;
                     width: 100%;
                     display: flex;
                     align-items: center;
+                    justify-content: center;
 
                     .what-btn {
                         width: 50%;
@@ -4344,7 +4345,7 @@ $border-color1: #0b486c;
                     .what-btn-two {
                         width: 50%;
                         padding: 10px;
-
+                        
                         a {
                             width: 100% !important;
                             font-weight: 600;
@@ -5359,6 +5360,8 @@ $border-color1: #0b486c;
 
                     .what {
                         flex-direction: column;
+                        align-items: center;
+                        justify-content:  center;
 
                         .what-btn {
                             width: 100%;
@@ -5366,6 +5369,17 @@ $border-color1: #0b486c;
 
                         .what-btn-two {
                             width: 100%;
+                            margin-top: 20px;
+                            text-align: center;
+                               
+                          
+                            a{
+                                width: 100%;
+                               padding: 20px 39px;
+                               
+
+                            }
+
                         }
                     }
                 }
